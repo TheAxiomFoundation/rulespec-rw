@@ -4,4 +4,4 @@
 [toolchain]
 axiom_corpus_release = "rw-rulespec-2026-07-16"
 axiom_corpus_release_content_sha256 = "e78f537fa45105afa12044f4062d20df59d443b893140de852ee39963030e74a"
-validation_waiver_set_sha256 = "d8e4fe90e6d9dc3f13ba4e953cd0a8872e234f197bc6e45220b7fa9e03ec90c1"
+validation_waiver_set_sha256 = "1d5321e79e357379590f7e0b9459cba26700b3734d6672ac74be91039e8d44e3"
